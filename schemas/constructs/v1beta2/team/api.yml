@@ -542,6 +542,7 @@ paths:
       operationId: listUsersNotInTeam
       summary: Get users that are not in a team
       description: >-
+        Returns a paginated list of organization users who are not currently members of the specified team.
         An `orgId` of `all` reads every organization and needs View All
         Organizations; from anyone else it answers 403 with the
         `AllOrganizationsScopeRefusedError` body. A 403 with a `MeshkitError`
